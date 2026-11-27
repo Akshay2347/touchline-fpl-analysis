@@ -1,6 +1,6 @@
 # Touchline — FPL Analytics & Squad Builder
 
-A Python project for exploring Fantasy Premier League data and building an upcoming-gameweek squad.
+a Python project for exploring Fantasy Premier League data and building an upcoming-gameweek squad.
 
 ### Features
 - Price- and opponent-aware linear regression
